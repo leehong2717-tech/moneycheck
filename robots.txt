@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leehong2717-tech.github.io/moneycheck/sitemap.xml
+Sitemap: https://moneycheck.pro/sitemap.xml

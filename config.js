@@ -4,7 +4,7 @@
    ===================================================================== */
 window.MC = {
   brand: { ko: "머니체크", en: "MoneyCheck" },
-  site: "https://leehong2717-tech.github.io/moneycheck",     /* 배포 시 실제 도메인으로 교체 */
+  site: "https://moneycheck.pro",     /* 배포 시 실제 도메인으로 교체 */
   year: 2026,
   checkedAt: "2026-12-01",
   family: { name: "플랜믹스", url: "https://aiplanmix.app", desc: "AI·OTT 구독료 계산기" },
