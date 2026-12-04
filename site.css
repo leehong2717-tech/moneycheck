@@ -337,3 +337,8 @@ tbody tr.hl td{background:var(--pill-2);font-weight:800}
   .site-header,.site-footer,.actions,.hero .fact-row,.related{display:none}
   body{background:#fff}
 }
+/* 가이드 페이지 (2026-12-04 추가) */
+.cta-row{margin:24px 0 4px}
+.article .table-wrap{margin:0 0 16px}
+.article table{font-size:14px}
+.article td.num,.article th.num{text-align:right}
